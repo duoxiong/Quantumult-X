@@ -1,0 +1,8 @@
+# Reloc Anti-Snapback (Safe Subset - preserves Apple Maps)
+# Clash / Stash / Mihomo:
+- DOMAIN,gs-loc.apple.com,REJECT
+- DOMAIN,gs-loc-cn.apple.com,REJECT
+
+# Quantumult X:
+host, gs-loc.apple.com, reject
+host, gs-loc-cn.apple.com, reject
